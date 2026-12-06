@@ -8,7 +8,8 @@ Software developer building web apps and command-line tools for pixel art.
   <tr>
     <td width="49%" valign="middle">
       <strong>Tolgrim Discs</strong><br>
-      A music discovery app with a searchable catalog, a persistent audio player, and a WebGL backdrop. Built with Astro, TypeScript, and Tailwind CSS.<br>
+      Music discovery with a searchable catalog, persistent player, and WebGL visuals.<br>
+      <sub>Astro · TypeScript · Tailwind CSS</sub><br>
       <a href="https://tolgrim-arch.github.io/tolgrim-discs/"><strong>Live demo</strong></a> · <a href="https://github.com/Tolgrim-arch/tolgrim-discs#readme">Source</a>
     </td>
     <td width="51%" align="center" valign="middle">
@@ -18,11 +19,11 @@ Software developer building web apps and command-line tools for pixel art.
   <tr>
     <td valign="middle">
       <strong>PixelAI-Tools</strong><br>
-      A Python CLI for generating pixel-art sprites, looping animations, and rotating sprite stacks.<br>
+      Python CLI for pixel-art sprites, animations, and sprite stacking.<br>
       <a href="https://github.com/Tolgrim-arch/PixelAI-Tools">Source</a> · <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase">More examples</a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/monster_walk_v2.gif" alt="Pixel-art creature in a looping walk cycle" width="66"> <img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/stack_car_turntable.gif" alt="Pixel-art car rotating on a turntable" width="66"> <img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/vfx_gem.gif" alt="Animated faceted pixel-art gem" width="66"></a>
+      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/stack_car_16dir.png" alt="PixelAI-Tools car spritesheet with sixteen viewing angles" width="220"></a>
     </td>
   </tr>
 </table>
