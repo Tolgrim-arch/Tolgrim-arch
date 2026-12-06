@@ -1,31 +1,31 @@
-<div align="center">
-  <h1>Damian · Tolgrim</h1>
-  <p><strong>Software developer · Web apps and creative tools</strong></p>
-  <p>I build lightweight apps for the web and command-line tools for pixel art and animation.</p>
-  <p><a href="#tolgrim-discs">Tolgrim Discs</a> · <a href="#pixelai-tools">PixelAI-Tools</a> · <a href="#stack--tools">Stack &amp; tools</a></p>
-</div>
+# Damian · Tolgrim
 
-## Tolgrim Discs
+Software developer building web apps and command-line tools for pixel art.
 
-A personal music discovery app built with **Astro, TypeScript, and Tailwind CSS**. Explore a searchable catalog, browse by artist, genre, origin, or decade, and listen to previews in a floating player that stays in place as you navigate. A custom WebGL mosaic frames the interface.
-
-[**Open the live demo**](https://tolgrim-arch.github.io/tolgrim-discs/) · [Source & implementation notes](https://github.com/Tolgrim-arch/tolgrim-discs#readme)
-
-[![Tolgrim Discs Explore view with album artwork, sidebar navigation, and a floating audio player](https://raw.githubusercontent.com/Tolgrim-arch/tolgrim-discs/main/docs/screenshots/explorar-desktop.jpg)](https://tolgrim-arch.github.io/tolgrim-discs/)
-
-## PixelAI-Tools
-
-A Python CLI that generates pixel-art sprites, animation loops, and rotating sprite stacks. It produces repeatable results and exports assets as sprite sheets and animated GIFs.
+## Selected projects
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/monster_walk_v2.gif" alt="Pixel-art creature in a looping walk cycle" width="128"></a><br><sub><strong>Character animation</strong></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/stack_car_turntable.gif" alt="Pixel-art car rotating on a turntable" width="128"></a><br><sub><strong>360° sprite stack</strong></sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/vfx_gem.gif" alt="Animated faceted pixel-art gem" width="128"></a><br><sub><strong>Procedural effects</strong></sub></td>
+    <td width="49%" valign="middle">
+      <strong>Tolgrim Discs</strong><br>
+      A music discovery app with a searchable catalog, a persistent audio player, and a WebGL backdrop. Built with Astro, TypeScript, and Tailwind CSS.<br>
+      <a href="https://tolgrim-arch.github.io/tolgrim-discs/"><strong>Live demo</strong></a> · <a href="https://github.com/Tolgrim-arch/tolgrim-discs#readme">Source</a>
+    </td>
+    <td width="51%" align="center" valign="middle">
+      <a href="https://tolgrim-arch.github.io/tolgrim-discs/"><img src="https://raw.githubusercontent.com/Tolgrim-arch/tolgrim-discs/main/docs/screenshots/explorar-desktop.jpg" alt="Tolgrim Discs catalog and floating audio player" width="360"></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <strong>PixelAI-Tools</strong><br>
+      A Python CLI for generating pixel-art sprites, looping animations, and rotating sprite stacks.<br>
+      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools">Source</a> · <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase">More examples</a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/monster_walk_v2.gif" alt="Pixel-art creature in a looping walk cycle" width="66"> <img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/stack_car_turntable.gif" alt="Pixel-art car rotating on a turntable" width="66"> <img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/vfx_gem.gif" alt="Animated faceted pixel-art gem" width="66"></a>
+    </td>
   </tr>
 </table>
-
-[**Explore the repository**](https://github.com/Tolgrim-arch/PixelAI-Tools) · [See more examples](https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase)
 
 ## Stack & tools
 
