@@ -2,8 +2,16 @@
   <h1>Damian · Tolgrim</h1>
   <p><strong>Software developer · Web apps and creative tools</strong></p>
   <p>I build lightweight apps for the web and command-line tools for pixel art and animation.</p>
-  <p><a href="#pixelai-tools">Featured project</a> · <a href="#stack--tools">Stack &amp; tools</a></p>
+  <p><a href="#tolgrim-discs">Tolgrim Discs</a> · <a href="#pixelai-tools">PixelAI-Tools</a> · <a href="#stack--tools">Stack &amp; tools</a></p>
 </div>
+
+## Tolgrim Discs
+
+A personal music discovery app built with **Astro, TypeScript, and Tailwind CSS**. Explore a searchable catalog, browse by artist, genre, origin, or decade, and listen to previews in a floating player that stays in place as you navigate. A custom WebGL mosaic frames the interface.
+
+[**Open the live demo**](https://tolgrim-arch.github.io/tolgrim-discs/) · [Source & implementation notes](https://github.com/Tolgrim-arch/tolgrim-discs#readme)
+
+[![Tolgrim Discs Explore view with album artwork, sidebar navigation, and a floating audio player](https://raw.githubusercontent.com/Tolgrim-arch/tolgrim-discs/main/docs/screenshots/explorar-desktop.jpg)](https://tolgrim-arch.github.io/tolgrim-discs/)
 
 ## PixelAI-Tools
 
