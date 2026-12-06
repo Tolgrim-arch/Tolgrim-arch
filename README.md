@@ -2,13 +2,11 @@
 
 I build lightweight web and native tools, with a soft spot for color, animation, and pixel art.
 
-## Featured projects
+## Featured project
 
-| Project | What it does | Explore |
-| :--- | :--- | :--- |
-| **Chromapick** | Extract color palettes and sample individual pixels from images in your browser. | [Live app](https://tolgrim-arch.github.io/chromapick/) · [Source](https://github.com/Tolgrim-arch/chromapick) |
-| **JitterFX** | Turn still illustrations into animated loops with a hand-drawn jitter effect. | [Live app](https://tolgrim-arch.github.io/TOLGRIM-JitterFX/) · [Source](https://github.com/Tolgrim-arch/TOLGRIM-JitterFX) |
-| **PixelAI-Tools** | Generate pixel art sprites and animations with a Python command-line toolkit. | [Source](https://github.com/Tolgrim-arch/PixelAI-Tools) |
+**PixelAI-Tools** is a Python command-line toolkit for generating pixel art sprites, animations, and rotating sprite stacks.
+
+[Source and animated examples](https://github.com/Tolgrim-arch/PixelAI-Tools#readme)
 
 ## Stack & tools
 
