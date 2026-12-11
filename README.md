@@ -9,13 +9,13 @@ Software developer building web apps and command-line tools for pixel art.
 <table>
   <tr>
     <td width="49%" valign="middle">
-      <strong>Tolgrim Discs</strong><br>
-      Music discovery with a searchable catalog, persistent player, and WebGL visuals.<br>
-      <sub>Astro · TypeScript · Tailwind CSS</sub><br>
-      <a href="https://tolgrim-arch.github.io/tolgrim-discs/"><strong>Live demo</strong></a> · <a href="https://github.com/Tolgrim-arch/tolgrim-discs#readme">Source</a>
+      <strong>PixelRestore</strong><br>
+      Browser-based pixel-art restoration studio and sprite editor. Recover damaged artwork, refine palettes, compare results and export sprites.<br>
+      <sub>TypeScript · React · Vite</sub><br>
+      <a href="https://tolgrim-arch.github.io/PixelRestore/"><strong>Live demo</strong></a> · <a href="https://github.com/Tolgrim-arch/PixelRestore#readme">Source</a>
     </td>
     <td width="51%" align="center" valign="middle">
-      <a href="https://tolgrim-arch.github.io/tolgrim-discs/"><img src="https://raw.githubusercontent.com/Tolgrim-arch/tolgrim-discs/main/docs/screenshots/explorar-desktop.jpg" alt="Tolgrim Discs catalog and floating audio player" width="360"></a>
+      <a href="https://github.com/Tolgrim-arch/PixelRestore"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelRestore/main/assets/pixelrestore-banner.gif" alt="PixelRestore animated original versus restored pixel-art comparison" width="360"></a>
     </td>
   </tr>
   <tr>
