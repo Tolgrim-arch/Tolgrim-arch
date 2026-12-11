@@ -1,5 +1,9 @@
 # Damian · Tolgrim
 
+<p align="center">
+  <a href="https://github.com/Tolgrim-arch/PixelAI-Tools"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/pixelai-tools-banner.gif" alt="PixelAI-Tools: pixel art car, flying dolphin, walking monster" width="100%"></a>
+</p>
+
 Software developer building web apps and command-line tools for pixel art.
 
 ## Selected projects
