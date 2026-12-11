@@ -1,8 +1,6 @@
 # Damian · Tolgrim
 
-<p align="center">
-  <a href="https://github.com/Tolgrim-arch/PixelAI-Tools"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/pixelai-tools-banner.gif" alt="PixelAI-Tools: pixel art car, flying dolphin, walking monster" width="100%"></a>
-</p>
+
 
 Software developer building web apps and command-line tools for pixel art.
 
@@ -27,7 +25,7 @@ Software developer building web apps and command-line tools for pixel art.
       <a href="https://github.com/Tolgrim-arch/PixelAI-Tools">Source</a> · <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase">More examples</a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/stack_car_16dir.png" alt="PixelAI-Tools car spritesheet with sixteen viewing angles" width="220"></a>
+      <a href="https://github.com/Tolgrim-arch/PixelAI-Tools#portfolio-showcase"><img src="https://raw.githubusercontent.com/Tolgrim-arch/PixelAI-Tools/master/samples/showcase/pixelai-tools-banner.gif" alt="PixelAI-Tools animated banner with rotating car, flying dolphin and walking monster" width="360"></a>
     </td>
   </tr>
 </table>
